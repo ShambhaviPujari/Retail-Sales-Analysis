@@ -47,7 +47,7 @@ This project analyzes retail sales data using Python to understand sales perform
 - Customer spending varied across the top 10 customers.
 
 ## Dashboard
-
+![Retail Sales Dashboard](Retail_Sales_Dashboard.png)
 The project includes a Retail Sales Analytics Dashboard showing:
 - Total revenue
 - Total transactions
